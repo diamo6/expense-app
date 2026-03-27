@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f5f6fa;
+}
+
+.app {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.balance {
+  text-align: center;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+}
+
+.summary {
+  display: flex;
+  gap: 10px;
+}
+
+.income {
+  flex: 1;
+  background: #e0ffe0;
+}
+
+.expense {
+  flex: 1;
+  background: #ffe0e0;
+}
+
+.list-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.list-container li {
+  background: white;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.fab {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #4facfe;
+  color: white;
+  border: none;
+  font-size: 30px;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+}
+
+.form-popup {
+  display: none;
+  position: fixed;
+  bottom: 100px;
+  right: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.form-popup input,
+.form-popup select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+/* ทำให้เต็มจอมือถือ */
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f5f6fa;
+  display: flex;
+  justify-content: center;
+}
+
+/* container */
+.app {
+  width: 100%;
+  max-width: 420px;
+  min-height: 100vh;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* ปรับขนาดตัวหนังสือ */
+h1 {
+  font-size: 22px;
+}
+
+h2 {
+  font-size: 18px;
+}
+
+/* ปุ่มลอย */
+.fab {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+}
+
+/* form ให้เต็มจอมือถือ */
+.form-popup {
+  width: calc(100% - 40px);
+  right: 20px;
+  bottom: 90px;
+}
+
+/* smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
